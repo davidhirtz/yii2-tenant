@@ -1,3 +1,7 @@
+## Unreleased
+
+- Removed the `position = false` sentinel of `Tenant::setDefaultPosition()`, which the typecast had made unreachable
+
 ## 3.12.0 (November 21, 2026)
 
 - Removed the admin's tenant breadcrumb and `Modules\Admin\Module::addTenantBreadcrumb()`

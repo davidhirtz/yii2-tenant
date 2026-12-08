@@ -33,7 +33,7 @@ use Yii;
  * @property string|null $cookie_domain
  * @property string|null $language
  * @property list<string>|null $languages
- * @property int|false $position
+ * @property int $position
  * @property DateTime|null $updated_at
  * @property DateTime $created_at
  */
@@ -462,9 +462,7 @@ class Tenant extends ActiveRecord implements
 
     protected function setDefaultPosition(): void
     {
-        if (!$this->position) {
-            $this->position = $this->position !== false ? ($this->getMaxPosition() + 1) : 0;
-        }
+        $this->position = $this->position ?: ($this->getMaxPosition() + 1);
     }
 
     /**
