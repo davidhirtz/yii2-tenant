@@ -1,4 +1,4 @@
-## Unreleased
+## 3.12.1 (December 12, 2026)
 
 - Removed the `position = false` sentinel of `Tenant::setDefaultPosition()`, which the typecast had made unreachable
 
